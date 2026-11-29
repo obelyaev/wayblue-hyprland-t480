@@ -28,6 +28,7 @@ modules:
         - emacs-pgtk
         - tailscale
         - cnrdrvcups-ufr2-uk-5.90-epm1.repacked.2.03.x86_64.rpm
+        - hyprsunset
         - brave-origin
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
